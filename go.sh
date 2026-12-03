@@ -75,7 +75,6 @@ cargo clean
 cargo build --target wasm32-unknown-unknown --release
 #wasm-pack build
 cd ..
-<<<<<<< HEAD
 
 rustup show
 if [ -n "$cible" ]; then
@@ -85,5 +84,3 @@ else
 fi
 ls -la application/target/$cible/release/
 exit 0
-=======
->>>>>>> 9fa6fc0 (Compilation statique.)
