@@ -15,8 +15,8 @@ regex = { version = "1.13.2" }
 sqlx = { version = "0.9.1", features = ["runtime-tokio", "tls-rustls", "sqlite-bundled", "postgres"] }
 r2d2 = { version = "*" }
 r2d2_sqlite = { version = "0.38.0" }
-serde = { version = "*", features = [ "derive" ] }
-serde_json = { version = "1.0.153" }
+serde = { version = "1.0.230", features = [ "derive" ] }
+serde_json = { version = "1.0.157" }
 uuid = { version = "1.29.3", features = [ "v4", "fast-rng", "macro-diagnostics" ] }
 chrono = { version = "0.4.45" }
 rayon = { version = "1.12.0" }
