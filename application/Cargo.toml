@@ -20,4 +20,4 @@ serde_json = { version = "1.0.157" }
 uuid = { version = "1.29.3", features = [ "v4", "fast-rng", "macro-diagnostics" ] }
 chrono = { version = "0.4.46" }
 rayon = { version = "1.12.0" }
-# openssl = { version = "0.10.82", features = ["vendored"] }
+# openssl = { version = "0.10.83", features = ["vendored"] }
